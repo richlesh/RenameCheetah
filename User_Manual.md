@@ -147,7 +147,7 @@ By default, the autosave interval is configured as 120 seconds.
 Scripts are stored in the local RenameCheetah settings file:
 
 ```text
-~/.renamecheetah-settings.json
+~/.config/glowingcat/renamecheetah-settings.json
 ```
 
 ---
@@ -597,7 +597,7 @@ Settings include:
 Settings are saved locally in:
 
 ```text
-~/.renamecheetah-settings.json
+~/.config/glowingcat/renamecheetah-settings.json
 ```
 
 ### ffprobe Path
@@ -729,7 +729,7 @@ RenameCheetah works locally on your computer.
 The app stores scripts, settings, panel sizes, window position, and license information in:
 
 ```text
-~/.renamecheetah-settings.json
+~/.config/glowingcat/renamecheetah-settings.json
 ```
 
 RenameCheetah does not need to upload your files to rename them.

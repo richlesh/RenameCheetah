@@ -9,7 +9,7 @@ RenameCheetah is a bare-bones cross-platform desktop application template built 
 ## Key Features
 
 ### Settings Window
-- Save/load settings to `~/.renamecheetah-settings.json`
+- Save/load settings to `~/.config/glowingcat/renamecheetah-settings.json`
 - Ready for app-specific settings to be added
 
 ### License Key Validation
